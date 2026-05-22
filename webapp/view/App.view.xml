@@ -1,0 +1,19 @@
+<mvc:View controllerName="demo.assign.assignment.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="app">
+    <pages>
+        <Page title="Login PAge">
+            <content>
+            <VBox class="sapUiSmallMargin">
+               
+                <Input id="username" placeholder="Username" value="{/username}" width="100px" />
+                <Input id="password" placeholder="Password" type="Password" width="100px" />
+                <Button text="Login" press="onLoginPress" />
+                </VBox>
+            </content>
+        </Page>
+        </pages>
+    </App>
+</mvc:View>
